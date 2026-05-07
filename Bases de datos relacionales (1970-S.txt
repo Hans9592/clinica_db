@@ -1,0 +1,14 @@
+Bases de datos relacionales (1970-SQL)  
+
+Bases de datos no relacionales (No tienen nada que ver con relacionamiento)
+
+
+
+
+
+Pilares fundamentales para las relacionales
+
+DDL (Data definition Languaje):
+comandos como : CREATE TABLE - PRIMARYS KEY - FOREIGN KEY - TIPOS DE DATOS - COMANDOS TIPO DROP 
+
+DML (DATA MANIPULATION LANGUAJE) : consultamos, manipulamos datos de la base de datos
